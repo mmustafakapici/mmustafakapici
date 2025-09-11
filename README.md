@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm M.Mustafa KAPICI</h1>
-<h3 align="center">I am student at Toros university. I am founder of AILAYZER.</h3>
+<h3 align="center">Ai Engineer. Machine Learning | Deep Learning | Image Processing | I am founder of AILAYZER.</h3>
 
 - 🔭 I’m currently working on [AILAYZER](https://www.ailayzer.tech)
 
