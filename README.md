@@ -3,7 +3,7 @@
 
 - 🌱 I’m currently learning **RAG LLM Agentic AI**
 
-- 👨‍💻 All of my skills are available at [https://mustafakapici.software](https://mustafakapici.com)
+- 👨‍💻 All of my skills are available at [https://mustafakapici.com](https://mustafakapici.com)
 
 - 📝 I regularly write articles on [https://medium.com/@Kolay.Zeka](https://medium.com/@Kolay.Zeka)
 
