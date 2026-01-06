@@ -1,11 +1,9 @@
 <h1 align="center">Hi 👋, I'm M.Mustafa KAPICI</h1>
-<h3 align="center">Ai Engineer. Machine Learning | Deep Learning | Image Processing | I am founder of AILAYZER.</h3>
+<h3 align="center">Ai Engineer. Machine Learning | Deep Learning | Image Processing | LLM-RAG .</h3>
 
-- 🔭 I’m currently working on [AILAYZER](https://www.ailayzer.tech)
+- 🌱 I’m currently learning **RAG LLM Agentic AI**
 
-- 🌱 I’m currently learning **C# .NET Core**
-
-- 👨‍💻 All of my skills are available at [https://mustafakapici.software](https://mustafakapici.software)
+- 👨‍💻 All of my skills are available at [https://mustafakapici.software](https://mustafakapici.com)
 
 - 📝 I regularly write articles on [https://medium.com/@Kolay.Zeka](https://medium.com/@Kolay.Zeka)
 
@@ -13,7 +11,6 @@
 
 - 📫 How to reach me **m.mustafakapici@gmail.com**
 
-- 📄 Know about my experiences [https://resume.io/r/ZYR3j9hq8](https://resume.io/r/ZYR3j9hq8)
 
 ###
 
@@ -21,7 +18,6 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://linkedin.com/in/mmustafa-kapici" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="mmustafa-kapici" height="30" width="40" /></a>
-<a href="https://codesandbox.com/mmustafakapici" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="mmustafakapici" height="30" width="40" /></a>
 <a href="https://kaggle.com/mustafakapici" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="mustafakapici" height="30" width="40" /></a>
 <a href="https://instagram.com/mmustafa_kapici" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="mmustafa_kapici" height="30" width="40" /></a>
 <a href="https://medium.com/@kolay.zeka" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@kolay.zeka" height="30" width="40" /></a>
